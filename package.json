@@ -10,7 +10,7 @@
   "build": {
     "appId": "com.example.billkit",
     "productName": "BillKit",
-    "files": ["main.js", "app/**", "docs/**"],
+    "files": ["main.js", "app.html", "app.js", "style.css", "index.html"],
     "win": { "target": "portable" }
   }
 }
